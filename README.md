@@ -1,25 +1,12 @@
-# The AI agent security map
+# AI agent security map
 
-![The AI agent security map](map.png)
+150 free, open-source tools to secure AI agents, sorted by what can go wrong and when you'd use them. Checked on GitHub, 27 Dec 2026.
 
-150 open-source tools to secure AI agents, sorted by what goes wrong and when you'd use them.
+⭐ **If this saves you time, star the repo.** It helps other builders find it, and I update it as tools ship or die.
 
-From Atharva Jaiswal (CTO, Anfloy). Every repo checked on GitHub on 27 Dec 2026: stars, last push, archived or not.
+**Jump to:** [Obeys text it reads](#1-your-agent-obeys-text-it-reads) · [Leaks private data](#2-your-agent-leaks-private-data) · [Does damage with its tools](#3-your-agent-does-damage-with-its-tools) · [Runs unsafe code](#4-your-agent-runs-unsafe-code) · [Installs an evil plugin](#5-your-agent-installs-an-evil-plugin)
 
-## How to use this map
-
-1. Find the rows that match your agent. If it reads emails or web pages, start with row 1. If it can delete or send things, row 3.
-2. Pick one tool per stage: one to test before launch, one to block at runtime, one to see what happened after.
-3. Check the Status column first. Stars tell you a tool was popular. The last push tells you someone still fixes it.
-4. Meta's Rule of Two is a good default: never give one agent all three of private data, untrusted input and the power to act.
-
-## The numbers
-
-- 150 tools, 943K GitHub stars between them.
-- 11 are archived, 9 of them in 2026 (llm-guard, CAI, Daytona, Docker's MCP gateway and more).
-- 52 (35%) haven't pushed code in 90+ days.
-- Only 12 help after an incident. Nothing open source covers leaked data or unsafe code after the fact.
-- Star counts marked "(stars unverified)" grew unusually fast for their age. Treat them as attention, not adoption.
+**Quick start:** pick the rows that match your agent, then one tool per stage (before launch, at runtime, after an incident). Check the Status column before the stars.
 
 ## 1. Your agent obeys text it reads
 
@@ -264,9 +251,8 @@ An MCP server, skill or plugin looks fine and then turns. Example: the fake post
 | [Agent-Threat-Rule/agent-threat-rules](https://github.com/Agent-Threat-Rule/agent-threat-rules) | Sigma-style rules for prompt injection and tool poisoning | 459 | Active |
 | [mcp-shark/mcp-shark](https://github.com/mcp-shark/mcp-shark) | Wireshark-style capture of MCP traffic | 182 | Quiet 90+ days |
 
-## Notes
+## Contribute
 
-- Pentest agents (Strix, Shannon, PentestGPT, PentAGI) attack your whole app, not one failure. They sit under row 4 as the closest fit.
-- Observability tools (Langfuse, Opik, Phoenix) sit under row 3 because their security value is a record of every tool call.
-- Left out: awesome lists, general infra (LiteLLM, OPA, Firecracker, gVisor, Trivy), and repos under ~40 stars.
-- Spot a missing tool or a wrong status? Open an issue or a PR and I'll add it to the next version.
+Missing a tool or spotted a wrong status? Open an issue or a PR.
+
+Made by Atharva Jaiswal, CTO at Anfloy. ⭐ Star it to get the updates.
